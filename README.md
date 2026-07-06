@@ -10,8 +10,11 @@ PDF
 Trello
 
 📂Proyectos
-📘Guia JavaScript Basico 
-Repositorio con ejercicios basicos de JavaScript desarrollados durante mi aprendizaje.
+📘Comic
+Boceto
+trailer 
+Panfleto
+
 
 📫Contacto
 Correo:19808757@clases.edu.sv
